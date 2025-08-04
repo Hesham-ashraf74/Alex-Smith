@@ -1,0 +1,195 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.clr {
+    clear: both;
+}
+
+.home {
+    position: relative;
+    background-image: url(img/WhatsApp\ Image\ 2023-03-07\ at\ 16.04.54.jpg);
+    background-size: cover;
+    filter:brightness(80%); 
+    background-position:center center ;
+   
+    height: 100vh; 
+    color: #b53f3f;
+    
+}
+
+.logo {
+    float: left;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    background-color: rgba(0, 0, 0, 0.8);
+    position: fixed;
+  width: 100%;
+
+}
+.navbar ul {
+   display: flex;
+   margin-left: 700px;
+}
+.navbar ul li {
+   padding: 30px 20px;
+   list-style: none;
+   font-size: 10px;
+   color: #fff; 
+}
+.navbar ul li:hover {
+        color: #cd063b;
+        transition: 0.4s;
+}
+.text {
+    float: right;
+}
+.text-light {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);   
+}
+
+    
+
+.img:hover{
+     
+    transition: 0.5s;
+    padding: 90px;
+    background: linear-gradient(to top,rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0));
+    bottom: -10;
+}
+.text2 {
+    padding: 10px 5px ;
+   margin: 20px;
+}
+.tab-content {
+    padding: 5px;
+   margin: 20px;
+}
+.definition {
+    line-height: 2.0;
+    margin-left: 240px; 
+    margin-top: 30px;
+}
+.def2 {
+    margin-left: 300px;
+}
+.buttons{
+    display: flex;
+    margin-left: 17%;
+}
+.button1{
+    width: 140px;
+    height: 50px;
+    background-color: #cd5b79;
+    color: #fff;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    margin: 5px 5px;
+}
+.button1:hover{
+    background-color: #cd063b;
+    transition: 0.4s;
+}
+.tri-content {
+    padding: 30px;
+ background-color: gainsboro;
+ line-height: 1.5;  
+ 
+}
+.tri-content img{
+    margin-bottom: 25px;
+}
+.text-tri {
+    left: 50%;
+}
+ .all {
+   margin: 20px;
+    display: flex;
+    justify-content: center;
+    padding: 60px 60px;
+   list-style: none;
+   font-size: 40px;
+ 
+}
+.content-for ul {
+    display: flex;
+    justify-content: center;
+    line-height: 3.5;
+}
+.content-for ul li{
+    list-style: none;
+    padding: 30px;
+   font-size: 20px;
+
+}
+.content-for ul li:hover{
+    color: #cd063b;
+    transition: 0.2s;
+    text-decoration: underline;
+
+}
+.images img{
+    margin-right: 90px;
+   width: 400px;
+
+}
+.images img:hover{
+    transition: 0.8s;
+  filter:brightness(0.4);  
+}
+.content-fif {
+    display: flex;
+    padding: 75px;
+ background-color: gainsboro;
+ line-height: 2.0;  
+}
+.content-fif img{
+    opacity: 0.9;
+    border-radius: 50px;
+}
+
+.str {
+    padding: 20px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 650px;
+    margin-right: 500px;
+    line-height: 1.5;
+border-left:15px solid red ;
+}
+.img11 img{
+    border-radius: 70px;
+    padding-right: 20px;
+}
+.sev-content{
+    padding: 30px;
+ background-color: gainsboro;
+ line-height: 1.5;
+}
+.pic1 {
+    background-color: #fff;
+}
+.pic2 {
+    background-color: #fff;
+}
+.pic3 {
+    background-color: #fff;
+}
+.more1:hover {
+    color: #cd063b;
+    transition: 0.3s;
+}
+.R:hover{
+    color: #cd063b;
+    transition: 0.3s;
+    text-decoration: underline;
+    font-size: 23px;
+
+}
